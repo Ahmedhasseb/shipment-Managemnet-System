@@ -7,13 +7,10 @@ namespace Domain.Entites
 
 
         public string UserId { get; set; }
-        public string FName { get; set; }
-        public string LName { get; set; }
-        public string UserName { get; set; }
+        public string Name { get; set; }
         public string Email { get; set; }
         public bool IsActive { get; set; }
-        public bool IsDeleted { get; set; }=false;
-        public int? BranchId { get; set; }
+        public int ManagerBranchId { get; set; }
         public Branch branch { get; set; }
     }
 }

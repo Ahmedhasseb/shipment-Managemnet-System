@@ -10,10 +10,10 @@ namespace Applcation.Comman
 
         public ErrorType ErrorType { get; set; }
 
-        protected Result(bool succes, string message, ErrorType errorsType, IEnumerable<string>? errors = null)
+        protected Result(bool succes, string Message, ErrorType errorsType, IEnumerable<string>? errors = null)
         {
            IsSuccess = succes;
-           Message = message;
+           Message = Message;
            Errors = (errors ?? Enumerable.Empty<string>()).ToArray();
            ErrorType = errorsType;
         }
@@ -29,7 +29,7 @@ namespace Applcation.Comman
 
         }
 
-        public static  Result Failure( ErrorType errorType,string Massage = "fauiler",IEnumerable<string>?error = null  )
+        public static  Result      Failure( ErrorType errorType,string Massage = "fauiler",IEnumerable<string>? error = null  )
         {
             if (errorType == ErrorType.None)
             {

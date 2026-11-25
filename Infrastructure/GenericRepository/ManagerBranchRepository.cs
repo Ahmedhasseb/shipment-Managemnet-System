@@ -22,12 +22,5 @@ namespace Infrastructure.GenericRepository
         {
             return await _dbContext.ManagerBranches.AsNoTracking().FirstOrDefaultAsync(mb => mb.UserId == id, cancellationToken);
         }
-
-        public async Task<List<ManagerBranch>> GetAllManagerBranchAcive( CancellationToken cancellationToken)
-        {
-           return await  _dbContext.ManagerBranches.AsNoTracking().Where(x=>x.IsDeleted==false&&x.IsActive==true).ToListAsync(cancellationToken);
-        }
-
-       
     }
 }
