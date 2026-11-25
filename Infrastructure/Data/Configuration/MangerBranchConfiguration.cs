@@ -18,7 +18,7 @@ namespace Infrastructure.Data.Configuration
             builder.Property(m => m.IsActive).HasDefaultValue(true);
             builder.HasOne(m => m.branch)
                     .WithOne(m => m.ManagerBranch)
-                    .HasForeignKey<ManagerBranch>(m => m.ManagerBranchId)
+                    .HasForeignKey<ManagerBranch>(m => m.BranchId)
                     .OnDelete(DeleteBehavior.Restrict);
             builder.HasOne<User>()
                    .WithOne()
