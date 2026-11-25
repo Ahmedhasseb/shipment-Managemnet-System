@@ -10,5 +10,8 @@ namespace Applcation.Interface.IRepository
     public interface IManagerBranchRepository:IGenericRepository<ManagerBranch>
     {
         Task<ManagerBranch> GetManagerBranchByIdAsync(string id, CancellationToken cancellationToken);
+        Task<List<ManagerBranch>> GetAllManagerBranchAcive(CancellationToken cancellationToken);
+
+
     }
 }

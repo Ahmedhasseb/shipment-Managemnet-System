@@ -20,6 +20,7 @@
   <ItemGroup>
     <Folder Include="Feature\Branches\BranchQuery\" />
     <Folder Include="Feature\Locations\Query\" />
+    <Folder Include="Feature\ManagerBranch\Command\NewFolder\" />
   </ItemGroup>
 
 </Project>
