@@ -2,9 +2,13 @@
 {
     public sealed record class RegisterManagerBranchDTO
     {
-        public string Name { get; init; }
-        public string Email { get; init; }
-        public int BranchId { get; init; }
+        public string FName { get; set; }
+        public string LName { get; set; }
+        public string PhoneNumber { get; set; }
+        public string UserName { get; set
+                ; }
+        public string Email { get; set; }
+        public int BranchId { get; set; }
 
 
     }
